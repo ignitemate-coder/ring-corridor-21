@@ -287,7 +287,7 @@ function renderCipherArea() {
 
   area.innerHTML = `
     <h3>RESTRICTED ADDENDUM</h3>
-    <p>The remainder of this document has been moved to a restricted record.</p>
+    <p>The remainder of this document has been moved to a restricted record. It screams.</p>
     <p>Access phrase recovered from the archive:</p>
     <div class="cipher">Where am I?</div>
     <label for="cipher-answer">RECONSTRUCT THE RECORD</label>
@@ -306,7 +306,7 @@ function solveCipher() {
   const answer = document.getElementById("cipher-answer").value.trim().toUpperCase();
   const feedback = document.getElementById("cipher-feedback");
 
-  if (answer === "Forget who I was") {
+  if (answer === "FORGET WHO I WAS") {
     cipherSolved = true;
     localStorage.setItem("sup_cipher", "1");
     feedback.textContent = "The Gallery remembers you.";
