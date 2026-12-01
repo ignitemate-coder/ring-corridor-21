@@ -289,7 +289,7 @@ function renderCipherArea() {
     <h3>RESTRICTED ADDENDUM</h3>
     <p>The remainder of this document has been moved to a restricted record.</p>
     <p>Access phrase recovered from the archive:</p>
-    <div class="cipher">GSV ULIOV</div>
+    <div class="cipher">Where am I?</div>
     <label for="cipher-answer">RECONSTRUCT THE RECORD</label>
     <input id="cipher-answer" autocomplete="off" spellcheck="false">
     <button class="action" id="cipher-submit">SUBMIT</button>
@@ -306,13 +306,13 @@ function solveCipher() {
   const answer = document.getElementById("cipher-answer").value.trim().toUpperCase();
   const feedback = document.getElementById("cipher-feedback");
 
-  if (answer === "THE FORCE") {
+  if (answer === "Forget who I was") {
     cipherSolved = true;
     localStorage.setItem("sup_cipher", "1");
-    feedback.textContent = "The record remembers you.";
+    feedback.textContent = "The Gallery remembers you.";
     setTimeout(openSuprematistDocument, 500);
   } else {
-    feedback.textContent = "That information does not belong to this record.";
+    feedback.textContent = "That information does not belong to this Gallery.";
   }
 }
 
